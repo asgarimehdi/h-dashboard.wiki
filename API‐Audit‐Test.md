@@ -1,0 +1,1 @@
+GitHub Wiki access test — h-dashboard
